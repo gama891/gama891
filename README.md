@@ -5,7 +5,7 @@ Full-stack developer based in Chile. I build web interfaces, APIs and relational
 **Available immediately** for full-stack roles in Chile and internationally.
 
 - [Professional portfolio](https://gamaliel-troncoso-portfolio.vercel.app/en/)
-- [LinkedIn](https://www.linkedin.com/in/gamaliel-troncoso-216212261/)
+- [LinkedIn](https://www.linkedin.com/in/gamaliel-troncoso/)
 
 ## Selected work
 
